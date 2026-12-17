@@ -41,6 +41,13 @@ config = MemiConfig(
     layout="enriched",
     title="memi slovensko",
     subtitle="precvič si pamäť",
+    # Search and link previews (see memi_engine/seo.py): what Google shows
+    # for the home page and for each category's landing page.
+    description="Obrázkový kvíz o Slovensku zadarmo: spoznaj kraje, mestá, pamiatky, rieky, jedlá, zvieratá a slávne osobnosti. Bez registrácie.",
+    home_title="memi slovensko — obrázkový kvíz o Slovensku",
+    category_title="{category} — obrázkový kvíz | {title}",
+    category_description="{category} – počet kariet: {count}. {description}",
+    category_intro="Počet kariet v tejto kategórii: {count}. Pozri sa na obrázok a skús ho pomenovať skôr, než odhalíš odpoveď.",
     favicon_color="#0B4EA2",
     sponsor_url="https://github.com/sponsors/filias",
     sponsor_text="podporiť",
