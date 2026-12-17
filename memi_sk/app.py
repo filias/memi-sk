@@ -55,7 +55,7 @@ config = MemiConfig(
     # mallorca is private), in the landing page's order.
     related_sites=[
         {"name": "memi.games", "url": "https://memi.games"},
-        {"name": "memi", "url": "https://world.memi.games"},
+        {"name": "memi world", "url": "https://world.memi.games"},
         {"name": "memi portugal", "url": "https://pt.memi.games"},
         {"name": "memi lisboa", "url": "https://lx.memi.games"},
         {"name": "memi united states", "url": "https://us.memi.games"},
