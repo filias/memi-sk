@@ -7,11 +7,12 @@ from memi_engine import MemiConfig, create_app
 # Import providers to register them
 import memi_sk.providers  # noqa: F401
 
-# The home page opens on the menu, and its empty card shows Slovakia's outline in its flag above
+# The home page opens on the menu, and its empty card shows Slovakia's outline in one colour above
 # "vyber kategóriu". The engine has no setting for that, so this rides on
 # analytics_html (raw HTML at the bottom of every page, after app.js); loading
 # a category replaces the card's text, so the map goes with it.
-# static/flag-map-slovakia.svg: Wikimedia Commons, "Flag-map of Slovakia.svg" by Stasyan117, CC BY-SA 4.0.
+# static/map-slovakia.png: the outline of Wikimedia Commons' "Flag-map of Slovakia.svg"
+# by Stasyan117 (CC BY-SA 4.0), in one colour.
 HOME_CARD_HTML = """
 <style>
     #status.home { width: 100%; text-align: center; }
@@ -22,7 +23,7 @@ HOME_CARD_HTML = """
     var status = document.getElementById('status');
     if (status && status.textContent.trim() === 'vyber kategóriu') {
         status.classList.add('home');
-        status.insertAdjacentHTML('afterbegin', '<img class="home-map" src="/static/flag-map-slovakia.svg" alt="Slovensko">');
+        status.insertAdjacentHTML('afterbegin', '<img class="home-map" src="/static/map-slovakia.png" alt="Slovensko">');
     }
 })();
 </script>
@@ -111,7 +112,7 @@ config = MemiConfig(
         <p>Krátke a časté sedenia fungujú lepšie než dlhé &mdash;
         <em>efekt rozloženia</em>. Pár minút denne stačí.</p>
 
-        <p>Mapa s vlajkou na úvodnej stránke: <a href="https://commons.wikimedia.org/wiki/File:Flag-map_of_Slovakia.svg">Stasyan117</a>, CC BY-SA 4.0.</p>
+        <p>Mapa na úvodnej stránke: obrys <a href="https://commons.wikimedia.org/wiki/File:Flag-map_of_Slovakia.svg">mapy od Stasyan117</a>, CC BY-SA 4.0.</p>
     """,
     label_theme="téma",
     label_about="o memi",
@@ -132,8 +133,8 @@ config = MemiConfig(
     label_listen="vypočuť",
     label_share="zdieľať",
     label_link_copied="odkaz skopírovaný",
-    # The "all done" card shows the same flag map as the home card.
-    done_html='<img class="home-map" src="/static/flag-map-slovakia.svg" alt="Slovensko">',
+    # The "all done" card shows the same map as the home card.
+    done_html='<img class="home-map" src="/static/map-slovakia.png" alt="Slovensko">',
 )
 
 instance_static = os.path.join(os.path.dirname(__file__), "..", "static")
