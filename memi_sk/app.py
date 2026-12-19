@@ -130,6 +130,8 @@ config = MemiConfig(
     label_all="všetky",
     label_open_map="otvoriť mapu",
     label_listen="vypočuť",
+    label_share="zdieľať",
+    label_link_copied="odkaz skopírovaný",
     # The "all done" card shows the same flag map as the home card.
     done_html='<img class="home-map" src="/static/flag-map-slovakia.svg" alt="Slovensko">',
 )
