@@ -133,6 +133,9 @@ config = MemiConfig(
     label_listen="vypočuť",
     label_share="zdieľať",
     label_link_copied="odkaz skopírovaný",
+    label_what_is_it="čo je to?",
+    label_card_count="počet kariet: {count} z {total}",
+    label_card_total="počet kariet: {total}",
     # The "all done" card shows the same map as the home card.
     done_html='<img class="home-map" src="/static/map-slovakia.png" alt="Slovensko">',
 )
