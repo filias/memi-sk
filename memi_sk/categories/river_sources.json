@@ -1,38 +1,71 @@
 {
  "Dunaj": {
   "wikidata": "Q1653",
-  "osm": 89652
+  "osm": 89652,
+  "into": null
  },
  "Váh": {
   "wikidata": "Q202598",
-  "osm": 3509398
+  "osm": 3509398,
+  "into": {
+   "wikidata": "Q1653",
+   "osm": 89652
+  }
  },
  "Hron": {
   "wikidata": "Q213230",
-  "osm": 5535853
+  "osm": 5535853,
+  "into": {
+   "wikidata": "Q1653",
+   "osm": 89652
+  }
  },
  "Nitra": {
   "wikidata": "Q369773",
-  "osm": 5536151
+  "osm": 5536151,
+  "into": {
+   "wikidata": "Q202598",
+   "osm": 3509398
+  }
  },
  "Hornád": {
   "wikidata": "Q846744",
-  "osm": 2812750
+  "osm": 2812750,
+  "into": {
+   "wikidata": "Q576032",
+   "osm": 89146
+  }
  },
  "Bodrog": {
   "wikidata": "Q631772",
-  "osm": 89118
+  "osm": 89118,
+  "into": {
+   "wikidata": "Q134350",
+   "osm": 88555
+  }
  },
  "Ipeľ": {
   "wikidata": "Q748872",
-  "osm": 89100
+  "osm": 89100,
+  "into": {
+   "wikidata": "Q1653",
+   "osm": 89652
+  }
  },
  "Morava": {
   "wikidata": "Q179251",
-  "osm": 1741294
+  "osm": 1741294,
+  "into": {
+   "wikidata": "Q1653",
+   "osm": 89652
+  }
  },
  "Poprad": {
   "wikidata": "Q756302",
-  "osm": 5544271
+  "osm": 5544271,
+  "into": {
+   "wikidata": "Q840694",
+   "osm": 2822415
+  }
  }
 }
