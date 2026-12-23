@@ -3,6 +3,7 @@
 from memi_engine import CategoryProvider, ScientificNameProvider, register
 from memi_engine import images
 
+from memi_sk import rivermaps
 from memi_sk.categories.regions import REGIONS, WIKIPEDIA as REGION_WIKI
 from memi_sk.categories.cities import (
     CITIES,
@@ -77,12 +78,20 @@ class RiversProvider(CategoryProvider):
     items = RIVERS
     override_name = True
 
+    footers = ["osm"]
+
     def get_image(self, item):
-        wiki = RIVER_WIKI.get(item, item)
-        return images.get_wikipedia_image(wiki)
+        return rivermaps.get_river_map(item) or images.get_wikipedia_image(
+            RIVER_WIKI.get(item, item)
+        )
 
     def get_tag(self, item):
         return RIVER_LENGTHS.get(item)
+
+    def get_wikipedia_title(self, item):
+        # The card is our own river map, with no article link; the panel
+        # reads the river's article (in Slovak where it has one).
+        return ("en", RIVER_WIKI.get(item, item))
 
 
 class LandmarksProvider(CategoryProvider):

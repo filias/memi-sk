@@ -50,6 +50,14 @@ config = MemiConfig(
     category_description="{category} – počet kariet: {count}. {description}",
     category_intro="Počet kariet v tejto kategórii: {count}. Pozri sa na obrázok a skús ho pomenovať skôr, než odhalíš odpoveď.",
     favicon_color="#0B4EA2",
+    footers={
+        "osm": (
+            'Mapy riek: <a href="https://www.openstreetmap.org/copyright"'
+            ' target="_blank" rel="noopener"'
+            ' style="color:var(--tag-secondary);">© prispievatelia OpenStreetMap</a>'
+            " a Natural Earth"
+        ),
+    },
     sponsor_url="https://github.com/sponsors/filias",
     sponsor_text="podporiť",
     # The memi.games landing page, then every other public edition (memi
