@@ -6,6 +6,7 @@ from memi_engine import MemiConfig, create_app
 
 # Import providers to register them
 import memi_sk.providers  # noqa: F401
+from memi_sk.descriptions import DESCRIPTIONS
 
 # The home page opens on the menu, and its empty card shows Slovakia's outline in one colour above
 # "vyber kategóriu". The engine has no setting for that, so this rides on
@@ -49,6 +50,9 @@ config = MemiConfig(
     category_title="{category} — obrázkový kvíz | {title}",
     category_description="{category} – počet kariet: {count}. {description}",
     category_intro="Počet kariet v tejto kategórii: {count}. Pozri sa na obrázok a skús ho pomenovať skôr, než odhalíš odpoveď.",
+    # What each category is: its page's intro, the side panel and its search
+    # snippet, in place of category_intro (see descriptions.py).
+    category_descriptions=DESCRIPTIONS,
     favicon_color="#0B4EA2",
     footers={
         "osm": (
