@@ -147,6 +147,7 @@ config = MemiConfig(
     label_listen="vypočuť",
     label_share="zdieľať",
     label_link_copied="odkaz skopírovaný",
+    label_card_copied="karta skopírovaná",
     label_what_is_it="čo je to?",
     label_card_count="počet kariet: {count} z {total}",
     label_card_total="počet kariet: {total}",
