@@ -151,6 +151,7 @@ config = MemiConfig(
     label_what_is_it="čo je to?",
     label_card_count="počet kariet: {count} z {total}",
     label_card_total="počet kariet: {total}",
+    label_card_progress="karta {seen} z {count}",
     # The "all done" card shows the same map as the home card.
     done_html='<img class="home-map" src="/static/map-slovakia.png" alt="Slovensko">',
 )
