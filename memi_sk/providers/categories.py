@@ -146,6 +146,7 @@ class PeopleProvider(CategoryProvider):
     key = "ľudia:všetci"
     items = PEOPLE_ALL
     override_name = True
+    question = "kto je to?"  # not the game's "čo je to?": a person
 
     def get_image(self, item):
         wiki = PEOPLE_WIKI.get(item, item)
